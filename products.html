@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/bakery-logo_c.png" alt="North Star Bakery training logo" width="200">
+      <div>
+        <p class="brand-name">North Star Bakery</p>
+        <p class="tagline">Baked with care in the heart of the neighborhood.</p>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" aria-current="page">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact and Pre-Orders</a></li>
+    </ul>
+  </nav>
+  <main id="main-content">
+    <header class="page-intro">
+      <h1>Our Products</h1>
+      <p>Choose from breads, pastries, and celebration cakes prepared in small batches.</p>
+      <div class="favorite-summary" id="favorite-summary" aria-live="polite">
+        <p id="favorite-message">You have not saved a favorite yet.</p>
+        <button class="text-button" id="clear-favorite" type="button" hidden>Clear saved favorite</button>
+      </div>
+    </header>
+
+    <section class="section-panel" aria-labelledby="breads-heading">
+      <h2 id="breads-heading">Breads</h2>
+      <figure>
+        <img src="images/bakery-bread_c.jpg" alt="Placeholder for the bakery bread assortment" width="700">
+        <figcaption>A selection of North Star Bakery's artisan breads, baked daily.</figcaption>
+      </figure>
+      <div class="product-grid">
+        <article class="product-card" data-product-id="classic-sourdough">
+          <h3>Classic Sourdough</h3><p>Tangy, chewy, and slow-fermented.</p><p class="price">$7-$10</p>
+          <button class="favorite-button" type="button" data-favorite-id="classic-sourdough" aria-pressed="false">Save as Favorite</button>
+        </article>
+        <article class="product-card" data-product-id="rosemary-sourdough">
+          <h3>Rosemary Sea Salt Sourdough</h3><p>Herb-infused sourdough topped with flaky sea salt.</p><p class="price">$9-$12</p>
+          <button class="favorite-button" type="button" data-favorite-id="rosemary-sourdough" aria-pressed="false">Save as Favorite</button>
+        </article>
+        <article class="product-card" data-product-id="whole-wheat">
+          <h3>Whole Wheat Sandwich Loaf</h3><p>A soft, hearty loaf for toast and sandwiches.</p><p class="price">$6-$8</p>
+          <button class="favorite-button" type="button" data-favorite-id="whole-wheat" aria-pressed="false">Save as Favorite</button>
+        </article>
+        <article class="product-card" data-product-id="dark-rye">
+          <h3>Dark Rye</h3><p>A dense loaf with a rich rye flavor.</p><p class="price">$7-$9</p>
+          <button class="favorite-button" type="button" data-favorite-id="dark-rye" aria-pressed="false">Save as Favorite</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-panel" aria-labelledby="pastries-heading">
+      <h2 id="pastries-heading">Pastries</h2>
+      <img src="images/bakery-signature-loaf_c.jpg" alt="Placeholder for the signature bakery item" width="700">
+      <div class="product-grid">
+        <article class="product-card" data-product-id="almond-croissant">
+          <h3>Almond Croissant</h3><p>Flaky pastry filled with almond cream.</p><p class="price">$3.50-$4.50</p>
+          <button class="favorite-button" type="button" data-favorite-id="almond-croissant" aria-pressed="false">Save as Favorite</button>
+        </article>
+        <article class="product-card" data-product-id="seasonal-danish">
+          <h3>Seasonal Danish</h3><p>A rotating pastry made with seasonal fruit.</p><p class="price">$3-$4</p>
+          <button class="favorite-button" type="button" data-favorite-id="seasonal-danish" aria-pressed="false">Save as Favorite</button>
+        </article>
+        <article class="product-card" data-product-id="morning-bun">
+          <h3>Morning Bun</h3><p>A spiral pastry with orange zest and cinnamon sugar.</p><p class="price">$3-$4</p>
+          <button class="favorite-button" type="button" data-favorite-id="morning-bun" aria-pressed="false">Save as Favorite</button>
+        </article>
+        <article class="product-card" data-product-id="blueberry-scone">
+          <h3>Blueberry Scone</h3><p>A tender scone with blueberries and vanilla glaze.</p><p class="price">$2.50-$3.50</p>
+          <button class="favorite-button" type="button" data-favorite-id="blueberry-scone" aria-pressed="false">Save as Favorite</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-panel" aria-labelledby="cakes-heading">
+      <h2 id="cakes-heading">Cakes and Special Orders</h2>
+      <p>Cakes are made to order. Please allow at least 72 hours for a custom celebration cake.</p>
+      <div class="product-grid">
+        <article class="product-card" data-product-id="vanilla-cake">
+          <h3>Classic Vanilla Layer Cake</h3><p>Vanilla sponge with buttercream frosting.</p><p class="price">$35-$55</p>
+          <button class="favorite-button" type="button" data-favorite-id="vanilla-cake" aria-pressed="false">Save as Favorite</button>
+        </article>
+        <article class="product-card" data-product-id="chocolate-cake">
+          <h3>Chocolate Fudge Cake</h3><p>Dark chocolate cake with ganache and fudge filling.</p><p class="price">$38-$58</p>
+          <button class="favorite-button" type="button" data-favorite-id="chocolate-cake" aria-pressed="false">Save as Favorite</button>
+        </article>
+        <article class="product-card" data-product-id="custom-cake">
+          <h3>Custom Celebration Cake</h3><p>Choose flavors, fillings, colors, and decorations.</p><p class="price">$55 and up</p>
+          <button class="favorite-button" type="button" data-favorite-id="custom-cake" aria-pressed="false">Save as Favorite</button>
+        </article>
+      </div>
+      <a class="button" href="contact.html">Start a Pre-Order</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Simulated North Star Bakery website for grader training.</p>
+    <p>123 Maple Street, Saint Paul, MN 55101 | <a href="contact.html">Contact North Star Bakery</a></p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

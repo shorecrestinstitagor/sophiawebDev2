@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Contact and Pre-Orders</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/bakery-logo_c.png" alt="North Star Bakery training logo" width="200">
+      <div>
+        <p class="brand-name">North Star Bakery</p>
+        <p class="tagline">Baked with care in the heart of the neighborhood.</p>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" aria-current="page">Contact and Pre-Orders</a></li>
+    </ul>
+  </nav>
+  <main id="main-content">
+    <header class="page-intro"><h1>Contact Us and Place a Pre-Order</h1><p>Send a question or request a bakery pickup using the form below.</p></header>
+
+    <section class="section-panel contact-layout" aria-labelledby="visit-heading">
+      <div>
+        <h2 id="visit-heading">Find Us</h2>
+        <address>
+          <p><strong>North Star Bakery</strong><br>123 Maple Street<br>Saint Paul, MN 55101</p>
+          <p>Phone: <a href="tel:+16515550142">(651) 555-0142</a><br>Email: <a href="mailto:hello@example.test">hello@example.test</a></p>
+        </address>
+      </div>
+      <div>
+        <table>
+          <caption>Weekly bakery hours</caption>
+          <thead><tr><th scope="col">Day</th><th scope="col">Hours</th></tr></thead>
+          <tbody>
+            <tr><td>Monday-Friday</td><td>6:30 AM-6:00 PM</td></tr>
+            <tr><td>Saturday</td><td>7:00 AM-4:00 PM</td></tr>
+            <tr><td>Sunday</td><td>7:00 AM-2:00 PM</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-panel" aria-labelledby="form-heading">
+      <h2 id="form-heading">Inquiry and Pre-Order Request Form</h2>
+      <p>Required fields are marked with an asterisk. This is a demonstration only: no request is sent. Your favorite and request type are remembered in this browser; your contact details are not saved by the site.</p>
+      <div class="saved-favorite-panel" id="saved-favorite-panel" hidden>
+        <p id="saved-favorite-text"></p>
+        <button class="text-button" id="use-favorite" type="button">Add my saved favorite to this request</button>
+      </div>
+      <form id="preorder-form" action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Your Contact Information</legend>
+          <div class="form-grid two-columns">
+            <div class="form-field">
+              <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="full-name" name="full_name" required minlength="2" autocomplete="name" placeholder="Jane Smith" aria-describedby="full-name-error">
+              <p class="field-error" aria-live="polite" id="full-name-error"></p>
+            </div>
+            <div class="form-field">
+              <label for="email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane@example.com" aria-describedby="email-error">
+              <p class="field-error" aria-live="polite" id="email-error"></p>
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(651) 555-0142" aria-describedby="phone-error">
+              <p class="field-error" aria-live="polite" id="phone-error"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order or Inquiry Details</legend>
+          <div class="form-grid two-columns">
+            <div class="form-field">
+              <label for="request-type">Request Type <span aria-hidden="true">*</span></label>
+              <select id="request-type" name="request_type" required aria-describedby="request-type-error">
+                <option value="">-- Select one --</option>
+                <option value="pre-order">Pre-Order</option>
+                <option value="cake">Custom Cake</option>
+                <option value="general-question">General Question</option>
+              </select>
+              <p class="field-error" aria-live="polite" id="request-type-error"></p>
+            </div>
+            <div class="form-field">
+              <label for="pickup-date">Preferred Pickup Date</label>
+              <input type="date" id="pickup-date" name="pickup_date">
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="item-details">Item Details <span aria-hidden="true">*</span></label>
+            <textarea id="item-details" name="item_details" rows="5" required minlength="10" placeholder="Describe the item, size, flavor, quantity, or message you would like." aria-describedby="item-details-error"></textarea>
+            <p class="field-error" aria-live="polite" id="item-details-error"></p>
+          </div>
+          <div class="form-field">
+            <label for="allergy-notes">Allergy Notes</label>
+            <textarea id="allergy-notes" name="allergy_notes" rows="3" placeholder="List allergies or dietary concerns."></textarea>
+          </div>
+        </fieldset>
+
+        <button class="button" type="submit">Submit Request</button>
+        <p class="required-note"><span aria-hidden="true">*</span> Required field</p>
+        <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Simulated North Star Bakery website for grader training.</p>
+    <p>123 Maple Street, Saint Paul, MN 55101 | <a href="contact.html">Contact North Star Bakery</a></p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

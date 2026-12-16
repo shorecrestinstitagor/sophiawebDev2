@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/bakery-logo_c.png" alt="North Star Bakery training logo" width="200">
+      <div>
+        <p class="brand-name">North Star Bakery</p>
+        <p class="tagline">Baked with care in the heart of the neighborhood.</p>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact and Pre-Orders</a></li>
+    </ul>
+  </nav>
+  <main id="main-content">
+    <section class="hero" aria-labelledby="welcome-heading">
+      <div class="hero-copy">
+        <h1 id="welcome-heading">Welcome to North Star Bakery</h1>
+        <p>North Star Bakery has served handmade breads, pastries, and cakes to the local community since 2008. Each item is prepared from scratch using dependable ingredients and time-tested recipes.</p>
+        <a class="button" href="products.html">Explore Our Products</a>
+      </div>
+      <div class="hero-media">
+        <picture>
+          <source media="(max-width: 600px)" srcset="images/bakery-feature-small_c.jpg">
+          <source media="(min-width: 601px)" srcset="images/bakery-feature-large_c.jpg">
+          <img src="images/bakery-feature-large_c.jpg" alt="Placeholder for the featured bakery loaf" width="600">
+        </picture>
+      </div>
+    </section>
+
+    <section aria-labelledby="highlights-heading">
+      <h2 id="highlights-heading">Visit Your Neighborhood Bakery</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Fresh Every Day</h3>
+          <p>Our bakers prepare artisan breads, pastries, and seasonal treats each morning.</p>
+        </article>
+        <article class="card">
+          <h3>Local Ingredients</h3>
+          <p>We choose regional flour, dairy, eggs, and fruit whenever possible.</p>
+        </article>
+        <article class="card">
+          <h3>Made for Celebrations</h3>
+          <p>Custom cakes and special orders help our neighbors mark important moments.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-panel hours-layout" aria-labelledby="hours-heading">
+      <div>
+        <h2 id="hours-heading">Hours and Location</h2>
+        <address>
+          <p>123 Maple Street<br>Saint Paul, MN 55101</p>
+          <p>Monday-Friday: 6:30 AM-6:00 PM<br>Saturday: 7:00 AM-4:00 PM<br>Sunday: 7:00 AM-2:00 PM</p>
+        </address>
+      </div>
+      <div>
+        <h2>A Welcome from Our Bakers</h2>
+        <audio controls preload="metadata">
+          <source src="media/bakery-welcome-training.wav" type="audio/wav">
+          Your browser does not support audio. Read the welcome message below.
+        </audio>
+        <p>Welcome to North Star Bakery. We bake breads and pastries fresh each morning. Visit our products page to explore our offerings and plan your next pickup.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Simulated North Star Bakery website for grader training.</p>
+    <p>123 Maple Street, Saint Paul, MN 55101 | <a href="contact.html">Contact North Star Bakery</a></p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
